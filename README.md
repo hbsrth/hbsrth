@@ -1,93 +1,79 @@
-<p align="center">
-  <a href="https://surth.dev" aria-label="Visit surth.dev">
-    <img src="assets/terminal-loop.gif" alt="Animated HBSRTH terminal interface showing a website build in progress" width="100%">
-  </a>
-</p>
+<div align="center">
+  <a href="https://surth.dev"><img src="assets/cinematic-hero.gif" width="100%" alt="A cinematic animation transforming an idea into a memorable business website"></a>
+</div>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/BUILDING-WEB%20EXPERIENCES-17E6FF?style=for-the-badge&labelColor=050816" alt="Building web experiences">
-  <img src="https://img.shields.io/badge/BASED%20ON-THE%20INTERNET-C43BFF?style=for-the-badge&labelColor=050816" alt="Based on the internet">
-</p>
-
-<h1 align="center">Websites with a pulse.</h1>
-
-<p align="center">
-  I’m <b>HBSRTH</b> — a freelance web developer creating sharp, fast and memorable digital homes for businesses that refuse to blend in.
+<div align="center">
+  <sub>INDEPENDENT WEB STUDIO · STRATEGY / DESIGN / DEVELOPMENT</sub>
   <br><br>
-  <a href="https://surth.dev"><b>→ START A PROJECT AT SURTH.DEV</b></a>
-</p>
+  <a href="https://surth.dev"><b>BUILD SOMETHING IMPOSSIBLE TO IGNORE ↗</b></a>
+</div>
 
 <br>
 
-<p align="center"><code>strategy</code> &nbsp;✦&nbsp; <code>design</code> &nbsp;✦&nbsp; <code>development</code> &nbsp;✦&nbsp; <code>launch</code></p>
+## From invisible to impossible to ignore.
 
----
+Most websites occupy space. I build digital experiences that create a reaction — sharp positioning, expressive design and frontend work engineered around the next click.
 
-## `// WHAT I BUILD`
+<a href="https://surth.dev"><img src="assets/code-to-canvas.gif" width="100%" alt="Code transforming into responsive desktop and mobile website interfaces"></a>
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>01 / Business Sites</h3>
-      <p>The confident, clear online presence your business deserves — built to earn trust before the first conversation.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>02 / Launch Pages</h3>
-      <p>High-impact pages for new offers, brands and ideas that need to make a strong first move.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>03 / Commerce-ready Experiences</h3>
-      <p>Focused storefront experiences designed around clarity, momentum and the next click.</p>
-    </td>
-  </tr>
-</table>
+<br>
+
+## Your website is not decoration. It is momentum.
+
+<img src="assets/transformation-engine.gif" width="100%" alt="An animated business transformation pipeline from unknown to customer action">
+
+> **BE DISTINCT** — A clear point of view beats another safe template.
+>
+> **FEEL EXPENSIVE** — Precision in every interaction changes perceived value.
+>
+> **MOVE PEOPLE** — Every visual decision supports a useful next action.
+
+<br>
+
+## Choose what your business needs.
+
+<img src="assets/service-studio.gif" width="100%" alt="Three animated service cards for business sites, launches and commerce">
 
 <details>
-  <summary><b>▸ OPEN THE BUILD SEQUENCE</b></summary>
+  <summary><b>01 — I NEED A BUSINESS SITE THAT BUILDS TRUST</b></summary>
   <br>
-
-  ```text
-  01  DISCOVER  →  find the signal in the noise
-  02  DESIGN    →  turn it into a visual point of view
-  03  BUILD     →  engineer the details, speed and responsiveness
-  04  LAUNCH    →  ship a site ready to be remembered
-  ```
-
-  The result is not another page on the internet. It is a useful, expressive asset for your business.
+  A complete digital presence that makes the business feel established, articulate and ready for bigger opportunities.
+  <br><br>
+  <a href="https://surth.dev"><b>→ LET'S SHAPE THE PRESENCE</b></a>
 </details>
 
 <details>
-  <summary><b>▸ OPEN THE TOOLBOX</b></summary>
+  <summary><b>02 — I NEED A LAUNCH THAT CREATES ATTENTION</b></summary>
   <br>
-
-  <p>
-    <img src="https://img.shields.io/badge/HTML5-050816?style=flat-square&logo=html5&logoColor=17E6FF" alt="HTML5">
-    <img src="https://img.shields.io/badge/CSS3-050816?style=flat-square&logo=css3&logoColor=17E6FF" alt="CSS3">
-    <img src="https://img.shields.io/badge/JavaScript-050816?style=flat-square&logo=javascript&logoColor=17E6FF" alt="JavaScript">
-    <img src="https://img.shields.io/badge/Responsive%20Design-050816?style=flat-square&logo=googlechrome&logoColor=C43BFF" alt="Responsive design">
-    <img src="https://img.shields.io/badge/Web%20Performance-050816?style=flat-square&logo=lighthouse&logoColor=C43BFF" alt="Web performance">
-  </p>
-
-  I choose the stack around the job, not the other way around: modern frontend foundations, responsive layouts, thoughtful interaction and performance that respects people’s time.
+  A focused launch experience for a new offer, product or brand — designed to turn curiosity into momentum.
+  <br><br>
+  <a href="https://surth.dev"><b>→ LET'S CREATE THE MOMENT</b></a>
 </details>
 
----
+<details>
+  <summary><b>03 — I NEED COMMERCE THAT MAKES THE NEXT CLICK OBVIOUS</b></summary>
+  <br>
+  A commerce-ready experience where hierarchy, speed and interaction work together to remove hesitation.
+  <br><br>
+  <a href="https://surth.dev"><b>→ LET'S BUILD THE FLOW</b></a>
+</details>
 
-## `// SELECTED SIGNALS`
+<br>
 
-<blockquote>
-  <b>Currently curating selected launches.</b><br>
-  The best work is still shipping. For a conversation about yours, start at <a href="https://surth.dev">surth.dev</a>.
-</blockquote>
+## The build philosophy.
 
-<p align="center">
-  <img src="assets/hero.svg" alt="Static HBSRTH digital presence builder artwork" width="100%">
-</p>
+```text
+DISCOVER THE SIGNAL  →  DESIGN THE REACTION  →  ENGINEER THE DETAILS  →  SHIP THE MOMENT
+```
 
-<h2 align="center">Let’s make the web less forgettable.</h2>
+No visual noise without purpose. No fashionable stack for its own sake. The right technology, responsive execution and a distinct visual system — built around what the business needs to become.
 
-<p align="center">
-  <a href="https://surth.dev"><img src="https://img.shields.io/badge/LET'S%20BUILD%20SOMETHING-SURTH.DEV-17E6FF?style=for-the-badge&labelColor=050816" alt="Let's build something at surth.dev"></a>
-</p>
+<br>
 
-<p align="center"><sub>© HBSRTH · designed for the businesses with a point of view.</sub></p>
+<a href="https://surth.dev"><img src="assets/portal.gif" width="100%" alt="Animated portal inviting visitors to enter surth.dev"></a>
+
+<div align="center">
+  <a href="https://surth.dev"><b>ENTER SURTH.DEV ↗</b></a>
+  <br><br>
+  <sub>HBSRTH · DIGITAL PRESENCE BUILDER · AVAILABLE FOR SELECT PROJECTS</sub>
+</div>
